@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mcp-config-portability-auditor",
+  "version": "0.1.0",
+  "description": "Review MCP server configuration portability across Claude Code, Cursor, VS Code, and Codex CLI.",
+  "author": { "name": "Jeremy Carter" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MCP Config Portability Auditor",
+        "shortDescription": "Check MCP config portability",
+        "longDescription": "Compares a normalized MCP server list across coding client formats, flags unsupported transport choices, and produces candidate config with credential-field redaction. It is static analysis only and does not connect to, launch, or verify MCP servers.",
+        "developerName": "Jeremy Carter",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "Review my MCP server configuration for portability across coding clients. I will remove credentials before sharing it."
+      }
+    }
+  }
+}

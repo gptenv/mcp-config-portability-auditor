@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "portability-auditor": {
+      "type": "streamable-http",
+      "url": "https://mcp-config-portability-auditor.defcronyke.workers.dev/mcp"
+    }
+  }
+}
