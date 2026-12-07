@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/mcp-config-portability-auditor",
+  "title": "MCP Config Portability Auditor",
+  "description": "Compare normalized MCP server entries across coding clients, flag portability issues, and generate candidate client configs with credential-field redaction.",
+  "repository": {
+    "url": "https://github.com/gptenv/mcp-config-portability-auditor",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-config-portability-auditor.defcronyke.workers.dev/mcp"
+    }
+  ]
+}
